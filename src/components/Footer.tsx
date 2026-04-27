@@ -16,14 +16,7 @@ export default function Footer() {
               Empowering communities to identify, report, and reduce waste for a cleaner, healthier environment.
             </p>
             <div className="mt-6 flex items-center gap-3">
-              {[Facebook, Twitter, Instagram].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-9 h-9 bg-gray-800 hover:bg-emerald-500 rounded-lg flex items-center justify-center transition-colors group"
-                >
-                  <Icon className="w-4 h-4 text-gray-400 group-hover:text-white transition-colors" />
-                </a>
+
               ))}
             </div>
           </div>
@@ -55,8 +48,8 @@ export default function Footer() {
             <ul className="space-y-4 text-sm">
               {[
                 { icon: Mail, text: 'contact@clearspace.org' },
-                { icon: Phone, text: '+1 (555) 012-3456' },
-                { icon: MapPin, text: '123 Green Ave, Eco City' },
+                { icon: Phone, text: '+94759772144' },
+                { icon: MapPin, text: 'Padukka, Sri Lanka' },
               ].map(({ icon: Icon, text }) => (
                 <li key={text} className="flex items-start gap-3">
                   <Icon className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
